@@ -1,0 +1,61 @@
+// 50 tên đối thủ phong cách chiến tướng Việt Nam (không gắn chữ BOT)
+export const BOT_NAMES: readonly string[] = [
+  'Kình Trụ',
+  'Lực Thiên',
+  'Phá Giáp',
+  'Thiết Phong',
+  'Lôi Đình',
+  'Hỏa Long',
+  'Bá Vương',
+  'Cuồng Phong',
+  'Thần Tiễn',
+  'Sát Phá',
+  'Chấn Thiên',
+  'Huyền Vũ',
+  'Bạch Hổ',
+  'Thanh Long',
+  'Chu Tước',
+  'Vô Ảnh',
+  'Ám Sát',
+  'Độc Cô',
+  'Tử Thần',
+  'Kỳ Lân',
+  'Thiên Ưng',
+  'Mãnh Hổ',
+  'Đại Bàng',
+  'Tuyết Sơn',
+  'Liệt Hỏa',
+  'Cuồng Lôi',
+  'Phong Vân',
+  'Băng Tâm',
+  'Thiết Giáp',
+  'Trường Sơn',
+  'Hoàng Sa',
+  'Cửu Long',
+  'Định Hải',
+  'Khai Thiên',
+  'Phá Trận',
+  'Xung Phong',
+  'Vạn Thắng',
+  'Hùng Vương',
+  'Lạc Hồng',
+  'Quang Trung',
+  'Bình Định',
+  'Sóng Thần',
+  'Bão Táp',
+  'Thiên Lôi',
+  'Cự Giải',
+  'Hắc Long',
+  'Xích Quỷ',
+  'Kim Cang',
+  'Ngọc Hoàng',
+  'Phi Long',
+];
+
+export function pickRandomBotName(excludeName?: string): string {
+  const candidates = excludeName
+    ? BOT_NAMES.filter((name) => name !== excludeName)
+    : BOT_NAMES;
+  const idx = Math.floor(Math.random() * candidates.length);
+  return candidates[idx];
+}

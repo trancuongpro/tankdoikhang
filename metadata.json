@@ -1,0 +1,6 @@
+{
+  "name": "Tank Đối Kháng",
+  "description": "Game bắn xe tank 2D arcade theo lượt với 40 vũ khí độc đáo và địa hình đồi núi phá hủy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
